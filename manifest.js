@@ -107,6 +107,9 @@ const files = [{
 }, {
   src: 'etc/systemd/system/systemd-resolved-resume.service',
 }, {
+  src: 'etc/containers/registries.conf',
+  pkgs: ['podman']
+}, {
   src: 'etc/udev/rules.d/50-zsa.rules',
 }, {
   src: 'etc/xdg/reflector/reflector.conf',
