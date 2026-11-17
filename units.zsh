@@ -48,8 +48,8 @@ fi
 
 if [[ $(hostname) == 'Sleipnir' || $(hostname) == 'Fenrir' || $(hostname) == 'Frigg' ]]; then
   enabled+=('systemd-networkd')
-elif [[ $(hostname) == 'Freyja' || $(hostname) == 'Sleipnir' ]]; then
-  enabled+=('dhcpcd')
+elif [[ $(hostname) == 'Freyja' ]]; then
+  enabled+=('systemd-networkd')
 elif [[ $(hostname) == 'Gungnir' ]]; then
   enabled+=('iwd')
   enabled+=('systemd-networkd')
@@ -65,9 +65,7 @@ for unit in $disabled; do
   sudo -S systemctl disable $unit
 done
 
-# TODO This will fail under initial arch-chroot.
-#      Ignore for now and run it after first boot.
-sudo -S ln -s -f /run/systemd/resolve/resolv.conf /etc/resolv.conf
-sudo chattr +i "$(realpath /etc/resolv.conf)"
+# Use the local stub so resolved retains split-DNS routing (including Tailscale).
+sudo -S ln -s -f -n /run/systemd/resolve/stub-resolv.conf /etc/resolv.conf
 
 exit
