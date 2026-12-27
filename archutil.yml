@@ -149,32 +149,27 @@ packages:
     - man-db
     - mlocate
     - inetutils
-    - p7zip
     - pacman-contrib
     - reflector
     - ripgrep
     - rsync
     - rclone
     - the_silver_searcher
-    - unrar
     - unzip
     - wget
     - wol
     - words
     - zip
-    - shellcheck
     - dynocsv
 
   terminal:
     - asciinema
-    - autojump
     - bc
     - diff-so-fancy
     - git-delta
     - figlet
     - fzf
     - glances
-    - httpie
     - ponysay
     - tmux
     - tmuxinator
@@ -203,10 +198,8 @@ packages:
 
   devel:
     - base-devel
-    - blas
     - ctags
     - gcc-fortran
-    - lapack
     - libffi
     - libgit2
     - libyaml
@@ -217,8 +210,6 @@ packages:
     - python-pandocfilters
     - python-pygments
     - python-poetry
-    - r
-    - rust
     - php
     - composer
     - sqlite
@@ -230,12 +221,10 @@ packages:
     - android-tools
     - android-udev
     - aws-cli-v2
-    - cabal-install
     - dbeaver
     - doppler-cli-bin
     - docker-desktop
     - docker-buildx
-    - ghc
     - git
     - git-lfs
     - go
@@ -355,6 +344,33 @@ packages:
     - nginx
     - samba
 
+  legacy-tools:
+    - p7zip
+    - pciutils
+    - shellcheck
+    - unrar
+    - which
+    - wiki-tui
+
+  legacy-terminal:
+    - autojump
+    - httpie
+
+  legacy-devel:
+    - blas
+    - gcc
+    - lapack
+    - r
+    - rust
+
+  legacy-development:
+    - cabal-install
+    - ghc
+
+  legacy-deps:
+    - entr
+    - prettier
+
   next-tools:
     - fish
     - fisher
@@ -382,16 +398,14 @@ packages:
     - zenith
     - zoxide
     - nushell
-    - shellcheck
+    - shellcheck-bin
     - dua-cli
     - presenterm
     - ripgrep-all
-    - wiki-tui
     - chezmoi
     - efivar
     - lsof
     - usbutils
-    - pciutils
     - gptfdisk
     - bind
     - dnssec-tools
@@ -413,7 +427,6 @@ packages:
     - strace
     - tree
     - wget
-    - which
     - git
     - git-lfs
     - gnupg
@@ -431,15 +444,12 @@ packages:
     - libyaml
     - perl-libwww
     - sqlite
-    - gcc
     - gcc-fortran
     - clang
     - clojure
     - leiningen
     - go
     - jdk-openjdk
-    - ghc
-    - cabal-install
     - lua
     - lua-sec
     - stylua
@@ -461,8 +471,6 @@ packages:
     - ruby
     - ruby-stdlib
     - ruby-pry
-    - r
-    - rust
     - ctags
     - github-cli
     - mise
@@ -473,7 +481,6 @@ packages:
     - chafa
     - imagemagick
     - poppler
-    - prettier
     - python-black
     - python-jedi
     - python-watchdog
@@ -482,7 +489,7 @@ packages:
     - ruby-docs
     - shfmt
     - usage
-    - entr
+    - watchexec
 
   # Must be built manually.
   build:
