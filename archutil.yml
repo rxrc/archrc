@@ -32,7 +32,6 @@ sets:
     - graphical
 
   macbook:
-    - macbook
     - efi
     - intel
     - next-wifi
@@ -104,18 +103,11 @@ packages:
     - nvidia-open
 
   bumblebee:
-    - bumblebee
-    - bbswitch
     - mesa
-    - acpi_call
-    - virtualgl
     - nvidia-utils
 
   efi:
     - efibootmgr
-
-  bios:
-    - grub
 
   backlight:
     - acpilight
@@ -123,12 +115,7 @@ packages:
   sof:
     - sof-firmware
 
-  macbook:
-    - bcwc-pcie-git
-    - kbdlight
-
   vmware:
-    - open-vm-tools
     - mesa
 
   core:
@@ -226,8 +213,6 @@ packages:
     - jdk-openjdk
     - terraform
     - vagrant
-    - virtualbox
-    - virtualbox-host-dkms
     - visual-studio-code-bin
 
   print:
@@ -316,10 +301,22 @@ packages:
   legacy-amd:
     - xf86-video-amdgpu
 
+  legacy-bumblebee:
+    - bumblebee
+    - bbswitch
+    - acpi_call
+    - virtualgl
+
+  legacy-bios:
+    - grub
+
   legacy-macbook:
+    - bcwc-pcie-git
+    - kbdlight
     - xf86-input-mtrack-git
 
   legacy-vmware:
+    - open-vm-tools
     - xf86-input-vmmouse
     - xf86-video-vmware
 
@@ -349,6 +346,8 @@ packages:
     - cabal-install
     - ghc
     - golangci-lint-bin
+    - virtualbox
+    - virtualbox-host-dkms
 
   legacy-print:
     - pandoc-cli
