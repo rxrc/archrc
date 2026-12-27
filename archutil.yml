@@ -141,7 +141,6 @@ packages:
     - wol
     - words
     - zip
-    - dynocsv
 
   terminal:
     - bc
@@ -186,34 +185,20 @@ packages:
     - php
     - composer
     - sqlite
-    - watchman-bin
     - yarn
     - zlib
 
   development:
     - android-tools
     - android-udev
-    - aws-cli-v2
     - dbeaver
-    - doppler-cli-bin
-    - docker-desktop
-    - docker-buildx
     - git
     - git-lfs
     - go
-    - goreleaser
     - github-cli
-    - gradle
-    - kubectl
-    - helm
-    - hugo
-    - kubectx
     - leiningen
     - postgresql
     - jdk-openjdk
-    - terraform
-    - vagrant
-    - visual-studio-code-bin
 
   print:
     - biber
@@ -315,6 +300,7 @@ packages:
 
   legacy-tools:
     - ack
+    - dynocsv
     - p7zip
     - pciutils
     - shellcheck
@@ -334,13 +320,27 @@ packages:
     - lapack
     - r
     - rust
+    - watchman-bin
 
   legacy-development:
+    - aws-cli-v2
     - cabal-install
+    - docker-buildx
+    - docker-desktop
+    - doppler-cli-bin
     - ghc
     - golangci-lint-bin
+    - goreleaser
+    - gradle
+    - helm
+    - hugo
+    - kubectl
+    - kubectx
+    - terraform
+    - vagrant
     - virtualbox
     - virtualbox-host-dkms
+    - visual-studio-code-bin
 
   legacy-print:
     - pandoc-cli
