@@ -89,12 +89,10 @@ packages:
 
   intel:
     - libva-intel-driver
-    - xf86-video-intel
     - intel-media-driver
     - intel-ucode
 
   amd:
-    - xf86-video-amdgpu
     - amd-ucode
 
   nvidia:
@@ -123,12 +121,9 @@ packages:
   macbook:
     - bcwc-pcie-git
     - kbdlight
-    - xf86-input-mtrack-git
 
   vmware:
     - open-vm-tools
-    - xf86-input-vmmouse
-    - xf86-video-vmware
     - mesa
 
   core:
@@ -255,10 +250,8 @@ packages:
     - texlive
 
   xorg:
-    - xorg-server
     - xorg-apps
     - xorg-xev
-    - xorg-xinit
     - xorg-xrandr
     - xautomation
     - xbindkeys
@@ -285,10 +278,6 @@ packages:
     - darkman
     - xfce4-settings
     - xdg-desktop-portal # select gtk
-
-    # LightDM
-    - lightdm
-    - lightdm-gtk-greeter
     - accountsservice
     - wmctrl
 
@@ -296,12 +285,6 @@ packages:
     - gtk3
     - adapta-gtk-theme
     - paper-icon-theme-git
-
-    # Awesome.
-    - awesome
-    - awesome-freedesktop-git
-    - lain-git
-    - vicious
 
     # Redshift.
     - redshift
@@ -344,6 +327,19 @@ packages:
     - nginx
     - samba
 
+  legacy-intel:
+    - xf86-video-intel
+
+  legacy-amd:
+    - xf86-video-amdgpu
+
+  legacy-macbook:
+    - xf86-input-mtrack-git
+
+  legacy-vmware:
+    - xf86-input-vmmouse
+    - xf86-video-vmware
+
   legacy-tools:
     - p7zip
     - pciutils
@@ -370,6 +366,21 @@ packages:
   legacy-deps:
     - entr
     - prettier
+
+  legacy-xorg:
+    - xorg-server
+    - xorg-xinit
+
+  legacy-window-manager:
+    # LightDM
+    - lightdm
+    - lightdm-gtk-greeter
+
+    # Awesome.
+    - awesome
+    - awesome-freedesktop-git
+    - lain-git
+    - vicious
 
   next-tools:
     - fish
