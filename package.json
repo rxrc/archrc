@@ -14,6 +14,7 @@
   },
   "scripts": {
     "start": "sudo curator",
+    "poststart": "sudo systemd-hwdb update",
     "postversion": "git push && git push --tags"
   },
   "dependencies": {

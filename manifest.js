@@ -110,6 +110,8 @@ const files = [{
   src: 'etc/containers/registries.conf',
   pkgs: ['podman']
 }, {
+  src: 'etc/udev/hwdb.d/90-matebook-keyboard.hwdb'
+}, {
   src: 'etc/udev/rules.d/50-zsa.rules',
 }, {
   src: 'etc/xdg/reflector/reflector.conf',
