@@ -237,10 +237,6 @@ packages:
 
   audio:
     - alsa-utils
-    - pavucontrol
-    - pulseaudio
-    - pulseaudio-alsa
-    - pulseaudio-bluetooth
     - pulseaudio-equalizer
     - pipewire
 
@@ -251,13 +247,10 @@ packages:
     - darkman
     - xfce4-settings
     - xdg-desktop-portal # select gtk
-    - accountsservice
     - wmctrl
 
     # GTK.
     - gtk3
-    - adapta-gtk-theme
-    - paper-icon-theme-git
 
     # Redshift.
     - redshift
@@ -360,10 +353,20 @@ packages:
     - xorg-server
     - xorg-xinit
 
+  legacy-audio:
+    - pavucontrol
+    - pulseaudio
+    - pulseaudio-alsa
+    - pulseaudio-bluetooth
+
   legacy-window-manager:
     # LightDM
     - lightdm
     - lightdm-gtk-greeter
+    - accountsservice
+
+    - adapta-gtk-theme
+    - paper-icon-theme-git
 
     # Awesome.
     - awesome
