@@ -254,12 +254,10 @@ packages:
     - insync
     - keepassxc
     - mcomix
-    - mumble
     - neovim-qt
     - neovide
     - flameshot
     - terminator
-    - thunderbird
     - transmission-gtk
     - viewnior
     - vlc
@@ -373,6 +371,10 @@ packages:
     - awesome-freedesktop-git
     - lain-git
     - vicious
+
+  legacy-graphical:
+    - mumble
+    - thunderbird
 
   next-system:
     - nftables
