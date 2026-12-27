@@ -35,7 +35,7 @@ sets:
     - macbook
     - efi
     - intel
-    - wifi
+    - next-wifi
 
   frigg:
     - efi
@@ -49,7 +49,7 @@ sets:
   gungnir:
     - efi
     - intel
-    - wifi
+    - next-wifi
     - backlight
     - sof
 
@@ -62,9 +62,16 @@ sets:
     - vmware
 
   next:
+    - next-system
+    - next-core
     - next-tools
+    - next-terminal
+    - next-fonts
     - next-deps
     - next-devel
+    - next-audio
+    - next-graphical
+    - next-wifi
 
 # List the packages with their categories below.
 packages:
@@ -79,11 +86,9 @@ packages:
     - bluez-utils
     - gptfdisk
     - lsof
-    - nftables
     - ntfs-3g
     - smbclient
     - sshfs
-    - linux-firmware
     - lvm2
     - util-linux
 
@@ -127,12 +132,9 @@ packages:
     - mesa
 
   core:
-    - openssh
-    - sudo
     - zsh
 
   tools:
-    - ack
     - aspell-en
     - colordiff
     - curl
@@ -144,12 +146,9 @@ packages:
     - man-db
     - mlocate
     - inetutils
-    - pacman-contrib
-    - reflector
     - ripgrep
     - rsync
     - rclone
-    - the_silver_searcher
     - unzip
     - wget
     - wol
@@ -158,15 +157,12 @@ packages:
     - dynocsv
 
   terminal:
-    - asciinema
     - bc
-    - diff-so-fancy
     - git-delta
     - figlet
     - fzf
     - glances
     - ponysay
-    - tmux
     - tmuxinator
 
   neovim:
@@ -177,28 +173,23 @@ packages:
     - fontforge
     - otf-font-awesome
     - powerline-fonts
-    - terminus-font
     - ttf-bitstream-vera
     - ttf-dejavu
     - gnu-free-fonts
     - ttf-inconsolata-g
     - ttf-liberation
-    - noto-fonts
     - noto-fonts-emoji
     - ttf-monoid
     - ttf-opensans
     - ttf-roboto
     - ttf-ubuntu-font-family
-    - ttf-firacode-nerd
 
   devel:
-    - base-devel
     - ctags
     - gcc-fortran
     - libffi
     - libgit2
     - libyaml
-    - linux-headers
     - npm
     - openssl
     - perl-libwww
@@ -223,7 +214,6 @@ packages:
     - git
     - git-lfs
     - go
-    - golangci-lint-bin
     - goreleaser
     - github-cli
     - gradle
@@ -246,7 +236,6 @@ packages:
     - cups-pdf
     - hplip
     - kindlegen
-    - pandoc-cli
     - texlive
 
   xorg:
@@ -269,7 +258,6 @@ packages:
     - pulseaudio-bluetooth
     - pulseaudio-equalizer
     - pipewire
-    - wireplumber
 
   window-manager:
     - maim
@@ -295,7 +283,6 @@ packages:
   graphical:
     - calibre
     - chromium
-    - firefox
     - firefox-developer-edition
     - google-chrome
     - gimp
@@ -303,7 +290,6 @@ packages:
     - inkscape
     - insync
     - keepassxc
-    - kitty
     - mcomix
     - mumble
     - neovim-qt
@@ -319,9 +305,6 @@ packages:
     - zathura-pdf-poppler
     - zathura-ps
     - foliate
-
-  wifi:
-    - iwd
 
   servers:
     - nginx
@@ -341,15 +324,18 @@ packages:
     - xf86-video-vmware
 
   legacy-tools:
+    - ack
     - p7zip
     - pciutils
     - shellcheck
+    - the_silver_searcher
     - unrar
     - which
     - wiki-tui
 
   legacy-terminal:
     - autojump
+    - diff-so-fancy
     - httpie
 
   legacy-devel:
@@ -362,6 +348,10 @@ packages:
   legacy-development:
     - cabal-install
     - ghc
+    - golangci-lint-bin
+
+  legacy-print:
+    - pandoc-cli
 
   legacy-deps:
     - entr
@@ -381,6 +371,14 @@ packages:
     - awesome-freedesktop-git
     - lain-git
     - vicious
+
+  next-system:
+    - nftables
+    - linux-firmware
+
+  next-core:
+    - openssh
+    - sudo
 
   next-tools:
     - fish
@@ -431,6 +429,8 @@ packages:
     - man-db
     - man-pages
     - moreutils
+    - pacman-contrib
+    - reflector
     - pkgfile
     - rclone
     - ripgrep
@@ -448,7 +448,18 @@ packages:
     - unrar-free
     - zlib
 
+  next-terminal:
+    - asciinema
+    - tmux
+
+  next-fonts:
+    - terminus-font
+    - noto-fonts
+    - ttf-firacode-nerd
+
   next-devel:
+    - base-devel
+    - linux-headers
     - blas-openblas
     - libffi
     - libgit2
@@ -501,6 +512,16 @@ packages:
     - shfmt
     - usage
     - watchexec
+
+  next-audio:
+    - wireplumber
+
+  next-graphical:
+    - firefox
+    - kitty
+
+  next-wifi:
+    - iwd
 
   # Must be built manually.
   build:
