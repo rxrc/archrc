@@ -164,7 +164,6 @@ packages:
     - gnu-free-fonts
     - ttf-inconsolata-g
     - ttf-liberation
-    - noto-fonts-emoji
     - ttf-monoid
     - ttf-opensans
     - ttf-roboto
@@ -332,6 +331,10 @@ packages:
     - pandoc-cli
 
   legacy-deps:
+    - chafa
+    - python-black
+    - python-jedi
+    - python-watchdog
     - entr
     - prettier
 
@@ -454,6 +457,7 @@ packages:
   next-fonts:
     - terminus-font
     - noto-fonts
+    - noto-fonts-emoji
     - ttf-firacode-nerd
 
   next-devel:
@@ -499,12 +503,8 @@ packages:
   next-deps:
     - python-matplotlib
     - python-scipy
-    - chafa
     - imagemagick
     - poppler
-    - python-black
-    - python-jedi
-    - python-watchdog
     - resvg
     - rlwrap
     - ruby-docs
