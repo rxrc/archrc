@@ -14,7 +14,9 @@ sets:
   main:
     - archutil
     - system
+    - next-system
     - core
+    - next-core
 
   user:
     - tools
@@ -24,29 +26,49 @@ sets:
     - devel
     - development
     - print
+    - legacy-tools
+    - legacy-terminal
+    - legacy-devel
+    - legacy-development
+    - legacy-print
+    - next-user
+    - next-terminal
+    - next-fonts
 
   gui:
     - xorg
+    - legacy-xorg
+    - legacy-audio
+    - next-audio
     - window-manager
+    - legacy-window-manager
+    - next-window-manager
     - graphical
+    - legacy-graphical
+    - next-graphical
 
   macbook:
+    - legacy-macbook
     - efi
     - intel
+    - legacy-intel
     - next-wifi
 
   frigg:
     - efi
     - amd
+    - legacy-amd
 
   sleipnir:
     - efi
     - intel
+    - legacy-intel
     - nvidia
 
   gungnir:
     - efi
     - intel
+    - legacy-intel
     - next-wifi
     - backlight
     - sof
@@ -54,14 +76,17 @@ sets:
   freyja:
     - efi
     - intel
+    - legacy-intel
     - sof
 
   fenrir:
     - vmware
+    - legacy-vmware
 
   next:
     - next-system
     - next-core
+    - next-user
     - next-tools
     - next-terminal
     - next-fonts
@@ -213,8 +238,6 @@ packages:
     - xbindkeys
     - xdotool
     - xscreensaver-arch-logo
-    - xsecurelock
-    - xss-lock
 
   window-manager:
     - numlockx
@@ -287,12 +310,9 @@ packages:
     - ack
     - dynocsv
     - p7zip
-    - pciutils
     - shellcheck
     - the_silver_searcher
     - unrar
-    - which
-    - wiki-tui
 
   legacy-terminal:
     - autojump
@@ -301,7 +321,6 @@ packages:
 
   legacy-devel:
     - blas
-    - gcc
     - lapack
     - r
     - rust
@@ -330,6 +349,12 @@ packages:
   legacy-print:
     - pandoc-cli
 
+  legacy-next:
+    - gcc
+    - pciutils
+    - which
+    - wiki-tui
+
   legacy-deps:
     - chafa
     - python-black
@@ -344,6 +369,8 @@ packages:
     - xorg-xev
     - xorg-xrandr
     - xclip
+    - xsecurelock
+    - xss-lock
 
   legacy-audio:
     - alsa-utils
@@ -381,6 +408,12 @@ packages:
   next-core:
     - openssh
     - sudo
+
+  next-user:
+    - pacman-contrib
+    - reflector
+    - base-devel
+    - linux-headers
 
   next-tools:
     - fish
@@ -431,8 +464,6 @@ packages:
     - man-db
     - man-pages
     - moreutils
-    - pacman-contrib
-    - reflector
     - pkgfile
     - rclone
     - ripgrep
@@ -461,8 +492,6 @@ packages:
     - ttf-firacode-nerd
 
   next-devel:
-    - base-devel
-    - linux-headers
     - blas-openblas
     - libffi
     - libgit2
