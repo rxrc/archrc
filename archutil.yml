@@ -15,7 +15,6 @@ sets:
     - archutil
     - system
     - next-system
-    - core
     - next-core
 
   user:
@@ -100,7 +99,6 @@ sets:
 # List the packages with their categories below.
 packages:
   archutil:
-    - python
     - python-yaml
 
   system:
@@ -108,8 +106,6 @@ packages:
     - tlp
     - bluez
     - bluez-utils
-    - gptfdisk
-    - lsof
     - ntfs-3g
     - smbclient
     - sshfs
@@ -143,41 +139,24 @@ packages:
   vmware:
     - mesa
 
-  core:
-    - zsh
-
   tools:
     - aspell-en
     - colordiff
-    - curl
     - dialog
     - dos2unix
     - hunspell
-    - jq
-    - moreutils
-    - man-db
     - mlocate
-    - inetutils
-    - ripgrep
-    - rsync
-    - rclone
-    - unzip
-    - wget
     - wol
     - words
-    - zip
 
   terminal:
     - bc
-    - git-delta
     - figlet
-    - fzf
     - glances
     - ponysay
     - tmuxinator
 
   neovim:
-    - neovim
     - vim-spell-en
 
   fonts:
@@ -195,34 +174,14 @@ packages:
     - ttf-ubuntu-font-family
 
   devel:
-    - ctags
-    - gcc-fortran
-    - libffi
-    - libgit2
-    - libyaml
-    - npm
-    - openssl
-    - perl-libwww
     - python-pandocfilters
     - python-pygments
-    - python-poetry
-    - php
-    - composer
-    - sqlite
-    - yarn
-    - zlib
 
   development:
     - android-tools
     - android-udev
     - dbeaver
-    - git
-    - git-lfs
-    - go
-    - github-cli
-    - leiningen
     - postgresql
-    - jdk-openjdk
 
   print:
     - biber
@@ -402,25 +361,60 @@ packages:
     - thunderbird
 
   next-system:
+    - gptfdisk
+    - lsof
     - nftables
     - linux-firmware
 
   next-core:
     - openssh
+    - python
     - sudo
+    - zsh
 
   next-user:
+    - curl
+    - jq
+    - moreutils
+    - man-db
+    - inetutils
     - pacman-contrib
     - reflector
+    - ripgrep
+    - rsync
+    - rclone
+    - unzip
+    - wget
+    - zip
+
     - base-devel
+    - ctags
+    - gcc-fortran
+    - libffi
+    - libgit2
+    - libyaml
     - linux-headers
+    - npm
+    - openssl
+    - perl-libwww
+    - python-poetry
+    - php
+    - composer
+    - sqlite
+    - yarn
+    - zlib
+
+    - git
+    - git-lfs
+    - go
+    - github-cli
+    - leiningen
+    - jdk-openjdk
 
   next-tools:
     - fish
     - fisher
-    - zsh
     - zellij
-    - neovim
     - yazi
     - xh
     - ouch
@@ -431,8 +425,6 @@ packages:
     - eza
     - fd
     - fx
-    - fzf
-    - git-delta
     - gitui
     - go-yq
     - hyperfine
@@ -448,41 +440,27 @@ packages:
     - ripgrep-all
     - chezmoi
     - efivar
-    - lsof
     - usbutils
-    - gptfdisk
     - bind
     - dnssec-tools
-    - inetutils
     - openbsd-netcat
-    - openssl
     - traceroute
     - whois
-    - curl
-    - jq
     - less
-    - man-db
     - man-pages
-    - moreutils
     - pkgfile
-    - rclone
-    - ripgrep
-    - rsync
     - strace
     - tree
-    - wget
-    - git
-    - git-lfs
     - gnupg
     - pinentry
-    - zip
-    - unzip
     - 7zip
     - unrar-free
-    - zlib
 
   next-terminal:
     - asciinema
+    - git-delta
+    - fzf
+    - neovim
     - tmux
 
   next-fonts:
@@ -493,40 +471,23 @@ packages:
 
   next-devel:
     - blas-openblas
-    - libffi
-    - libgit2
-    - libyaml
-    - perl-libwww
-    - sqlite
-    - gcc-fortran
     - clang
     - clojure
-    - leiningen
-    - go
-    - jdk-openjdk
     - lua
     - lua-sec
     - stylua
     - selene
     - luarocks
     - nodejs
-    - npm
     - pnpm
-    - yarn
-    - php
-    - composer
-    - python
     - python-numpy
     - bpython
     - ruff
     - python-pip
-    - python-poetry
     - uv
     - ruby
     - ruby-stdlib
     - ruby-pry
-    - ctags
-    - github-cli
     - mise
 
   next-deps:
