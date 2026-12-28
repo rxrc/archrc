@@ -27,7 +27,6 @@ sets:
 
   gui:
     - xorg
-    - audio
     - window-manager
     - graphical
 
@@ -69,6 +68,7 @@ sets:
     - next-deps
     - next-devel
     - next-audio
+    - next-window-manager
     - next-graphical
     - next-wifi
 
@@ -210,28 +210,18 @@ packages:
 
   xorg:
     - xorg-apps
-    - xorg-xev
-    - xorg-xrandr
     - xautomation
     - xbindkeys
-    - xclip
     - xdotool
     - xscreensaver-arch-logo
     - xsecurelock
     - xss-lock
 
-  audio:
-    - alsa-utils
-    - pulseaudio-equalizer
-    - pipewire
-
   window-manager:
-    - maim
     - numlockx
     - unclutter
     - darkman
     - xfce4-settings
-    - xdg-desktop-portal # select gtk
     - wmctrl
 
     # GTK.
@@ -246,7 +236,6 @@ packages:
   graphical:
     - calibre
     - chromium
-    - firefox-developer-edition
     - google-chrome
     - gimp
     - hexchat
@@ -256,7 +245,6 @@ packages:
     - mcomix
     - neovim-qt
     - neovide
-    - flameshot
     - terminator
     - transmission-gtk
     - viewnior
@@ -350,14 +338,21 @@ packages:
   legacy-xorg:
     - xorg-server
     - xorg-xinit
+    - xorg-xev
+    - xorg-xrandr
+    - xclip
 
   legacy-audio:
+    - alsa-utils
     - pavucontrol
     - pulseaudio
     - pulseaudio-alsa
     - pulseaudio-bluetooth
+    - pulseaudio-equalizer
 
   legacy-window-manager:
+    - maim
+
     # LightDM
     - lightdm
     - lightdm-gtk-greeter
@@ -518,10 +513,16 @@ packages:
     - watchexec
 
   next-audio:
+    - pipewire
     - wireplumber
+
+  next-window-manager:
+    - xdg-desktop-portal # select gtk
 
   next-graphical:
     - firefox
+    - firefox-developer-edition
+    - flameshot
     - kitty
 
   next-wifi:
