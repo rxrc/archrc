@@ -50,6 +50,9 @@ const files = [{
 }, {
   src: 'etc/locale.conf'
 }, {
+  src: 'etc/geoclue/conf.d/90-static.conf',
+  pkgs: ['geoclue']
+}, {
   src: 'etc/security/pam_env.conf'
 }, {
   src: 'etc/security/faillock.conf'

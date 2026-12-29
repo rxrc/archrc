@@ -199,9 +199,6 @@ packages:
     - xscreensaver-arch-logo
 
   window-manager:
-    - numlockx
-    - unclutter
-    - darkman
     - xfce4-settings
     - wmctrl
 
@@ -210,7 +207,6 @@ packages:
 
     # Redshift.
     - redshift
-    - geoclue
     - librsvg
     - python-gobject
 
@@ -341,6 +337,8 @@ packages:
 
   legacy-window-manager:
     - maim
+    - numlockx
+    - unclutter
 
     # LightDM
     - lightdm
@@ -507,6 +505,8 @@ packages:
     - wireplumber
 
   next-window-manager:
+    - darkman
+    - geoclue
     - xdg-desktop-portal # select gtk
 
   next-graphical:
