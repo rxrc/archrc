@@ -144,6 +144,9 @@ packages:
     - ttf-roboto
     - ttf-ubuntu-font-family
 
+  fonts-manual:
+    - ttf-ms-win11
+
   print:
     - biber
     - cups
@@ -166,9 +169,12 @@ packages:
     - mcomix
     - viewnior
 
-  servers:
+  legacy-servers:
     - nginx
     - samba
+
+  legacy-build:
+    - mathematica
 
   legacy-system:
     - ntfs-3g
@@ -505,8 +511,5 @@ packages:
 
   # Must be built manually.
   build:
-    - mathematica
-    - ttf-ms-win11
-
     # For Redshift, but must be installed manually as there is an AUR package with the same name.
     - python-xdg
