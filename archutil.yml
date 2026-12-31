@@ -30,6 +30,7 @@ sets:
     - next-user
     - next-terminal
     - next-fonts
+    - next-print
 
   gui:
     - legacy-xorg
@@ -85,6 +86,7 @@ sets:
     - next-tools
     - next-terminal
     - next-fonts
+    - next-print
     - next-deps
     - next-devel
     - next-audio
@@ -148,12 +150,8 @@ packages:
     - ttf-ms-win11
 
   print:
-    - biber
-    - cups
     - cups-pdf
     - hplip
-    - kindlegen
-    - texlive
 
   window-manager:
     # Redshift.
@@ -266,6 +264,7 @@ packages:
     - visual-studio-code-bin
 
   legacy-print:
+    - kindlegen
     - pandoc-cli
 
   legacy-next:
@@ -446,6 +445,11 @@ packages:
     - noto-fonts
     - noto-fonts-emoji
     - ttf-firacode-nerd
+
+  next-print:
+    - biber
+    - cups
+    - texlive
 
   next-devel:
     - blas-openblas
