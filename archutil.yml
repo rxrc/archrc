@@ -36,7 +36,6 @@ sets:
     - legacy-xorg
     - legacy-audio
     - next-audio
-    - window-manager
     - legacy-window-manager
     - next-window-manager
     - graphical
@@ -133,12 +132,6 @@ packages:
     - cups-pdf
     - hplip
 
-  window-manager:
-    # Redshift.
-    - redshift
-    - librsvg
-    - python-gobject
-
   graphical:
     - calibre
     - google-chrome
@@ -153,6 +146,7 @@ packages:
 
   legacy-build:
     - mathematica
+    - python-xdg
 
   legacy-system:
     - ntfs-3g
@@ -295,6 +289,7 @@ packages:
   legacy-window-manager:
     - maim
     - numlockx
+    - redshift
     - unclutter
     - wmctrl
     - xfce4-settings
@@ -492,6 +487,8 @@ packages:
     - darkman
     - geoclue
     - gtk3
+    - librsvg
+    - python-gobject
     - xdg-desktop-portal # select gtk
 
   next-graphical:
@@ -512,8 +509,3 @@ packages:
 
   next-wifi:
     - iwd
-
-  # Must be built manually.
-  build:
-    # For Redshift, but must be installed manually as there is an AUR package with the same name.
-    - python-xdg
