@@ -192,19 +192,10 @@ packages:
     - texlive
 
   xorg:
-    - xorg-apps
     - xautomation
     - xbindkeys
-    - xdotool
-    - xscreensaver-arch-logo
 
   window-manager:
-    - xfce4-settings
-    - wmctrl
-
-    # GTK.
-    - gtk3
-
     # Redshift.
     - redshift
     - librsvg
@@ -319,11 +310,14 @@ packages:
     - prettier
 
   legacy-xorg:
+    - xorg-apps
     - xorg-server
     - xorg-xinit
     - xorg-xev
     - xorg-xrandr
     - xclip
+    - xdotool
+    - xscreensaver-arch-logo
     - xsecurelock
     - xss-lock
 
@@ -339,6 +333,8 @@ packages:
     - maim
     - numlockx
     - unclutter
+    - wmctrl
+    - xfce4-settings
 
     # LightDM
     - lightdm
@@ -507,6 +503,7 @@ packages:
   next-window-manager:
     - darkman
     - geoclue
+    - gtk3
     - xdg-desktop-portal # select gtk
 
   next-graphical:
