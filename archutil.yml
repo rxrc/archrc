@@ -35,7 +35,6 @@ sets:
     - next-fonts
 
   gui:
-    - xorg
     - legacy-xorg
     - legacy-audio
     - next-audio
@@ -69,7 +68,7 @@ sets:
     - intel
     - legacy-intel
     - next-wifi
-    - backlight
+    - legacy-backlight
     - sof
 
   freyja:
@@ -130,9 +129,6 @@ packages:
   efi:
     - efibootmgr
 
-  backlight:
-    - acpilight
-
   sof:
     - sof-firmware
 
@@ -191,10 +187,6 @@ packages:
     - kindlegen
     - texlive
 
-  xorg:
-    - xautomation
-    - xbindkeys
-
   window-manager:
     # Redshift.
     - redshift
@@ -246,6 +238,9 @@ packages:
     - bcwc-pcie-git
     - kbdlight
     - xf86-input-mtrack-git
+
+  legacy-backlight:
+    - acpilight
 
   legacy-vmware:
     - open-vm-tools
@@ -315,6 +310,8 @@ packages:
     - xorg-xinit
     - xorg-xev
     - xorg-xrandr
+    - xautomation
+    - xbindkeys
     - xclip
     - xdotool
     - xscreensaver-arch-logo
