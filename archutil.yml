@@ -103,9 +103,6 @@ packages:
     - tlp
     - bluez
     - bluez-utils
-    - smbclient
-    - sshfs
-    - lvm2
     - util-linux
 
   intel:
@@ -159,6 +156,8 @@ packages:
 
   legacy-system:
     - ntfs-3g
+    - smbclient
+    - sshfs
 
   legacy-intel:
     - xf86-video-intel
@@ -326,6 +325,7 @@ packages:
     - acpi
     - gptfdisk
     - lsof
+    - lvm2
     - nftables
     - linux-firmware
 
