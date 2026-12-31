@@ -99,8 +99,6 @@ packages:
 
   system:
     - tlp
-    - bluez
-    - bluez-utils
     - util-linux
 
   intel:
@@ -315,6 +313,8 @@ packages:
 
   next-system:
     - acpi
+    - bluez
+    - bluez-utils
     - gptfdisk
     - lsof
     - lvm2
