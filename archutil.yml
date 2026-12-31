@@ -12,7 +12,6 @@ aur: "aura -A"
 # Collect categories together into sets.
 sets:
   main:
-    - archutil
     - system
     - legacy-system
     - next-system
@@ -94,12 +93,8 @@ sets:
 
 # List the packages with their categories below.
 packages:
-  archutil:
-    - python-yaml
-
   system:
     - tlp
-    - util-linux
 
   intel:
     - libva-intel-driver
@@ -320,10 +315,12 @@ packages:
     - lvm2
     - nftables
     - linux-firmware
+    - util-linux
 
   next-core:
     - openssh
     - python
+    - python-yaml
     - sudo
     - zsh
 
