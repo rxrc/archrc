@@ -19,7 +19,6 @@ sets:
     - next-core
 
   user:
-    - print
     - legacy-tools
     - legacy-terminal
     - legacy-neovim
@@ -127,10 +126,6 @@ packages:
 
   vmware:
     - mesa
-
-  print:
-    - cups-pdf
-    - hplip
 
   graphical:
     - calibre
@@ -247,6 +242,8 @@ packages:
     - ttf-inconsolata-g
 
   legacy-print:
+    - cups-pdf
+    - hplip
     - kindlegen
     - pandoc-cli
 
