@@ -19,13 +19,13 @@ sets:
     - next-core
 
   user:
-    - fonts
     - print
     - legacy-tools
     - legacy-terminal
     - legacy-neovim
     - legacy-devel
     - legacy-development
+    - legacy-fonts
     - legacy-print
     - next-user
     - next-terminal
@@ -131,23 +131,6 @@ packages:
 
   vmware:
     - mesa
-
-  fonts:
-    - fontforge
-    - otf-font-awesome
-    - powerline-fonts
-    - ttf-bitstream-vera
-    - ttf-dejavu
-    - gnu-free-fonts
-    - ttf-inconsolata-g
-    - ttf-liberation
-    - ttf-monoid
-    - ttf-opensans
-    - ttf-roboto
-    - ttf-ubuntu-font-family
-
-  fonts-manual:
-    - ttf-ms-win11
 
   print:
     - cups-pdf
@@ -262,6 +245,13 @@ packages:
     - virtualbox
     - virtualbox-host-dkms
     - visual-studio-code-bin
+
+  legacy-fonts:
+    - fontforge
+    - gnu-free-fonts
+    - powerline-fonts
+    - ttf-bitstream-vera
+    - ttf-inconsolata-g
 
   legacy-print:
     - kindlegen
@@ -444,7 +434,17 @@ packages:
     - terminus-font
     - noto-fonts
     - noto-fonts-emoji
+    - otf-font-awesome
+    - ttf-dejavu
     - ttf-firacode-nerd
+    - ttf-liberation
+    - ttf-monoid
+    - ttf-opensans
+    - ttf-roboto
+    - ttf-ubuntu-font-family
+
+  next-fonts-manual:
+    - ttf-ms-win11
 
   next-print:
     - biber
