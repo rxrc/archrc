@@ -18,15 +18,11 @@ sets:
     - next-core
 
   user:
-    - tools
-    - terminal
-    - neovim
     - fonts
-    - devel
-    - development
     - print
     - legacy-tools
     - legacy-terminal
+    - legacy-neovim
     - legacy-devel
     - legacy-development
     - legacy-print
@@ -135,26 +131,6 @@ packages:
   vmware:
     - mesa
 
-  tools:
-    - aspell-en
-    - colordiff
-    - dialog
-    - dos2unix
-    - hunspell
-    - mlocate
-    - wol
-    - words
-
-  terminal:
-    - bc
-    - figlet
-    - glances
-    - ponysay
-    - tmuxinator
-
-  neovim:
-    - vim-spell-en
-
   fonts:
     - fontforge
     - otf-font-awesome
@@ -168,16 +144,6 @@ packages:
     - ttf-opensans
     - ttf-roboto
     - ttf-ubuntu-font-family
-
-  devel:
-    - python-pandocfilters
-    - python-pygments
-
-  development:
-    - android-tools
-    - android-udev
-    - dbeaver
-    - postgresql
 
   print:
     - biber
@@ -235,27 +201,44 @@ packages:
 
   legacy-tools:
     - ack
+    - aspell-en
+    - colordiff
+    - dialog
+    - dos2unix
     - dynocsv
+    - hunspell
+    - mlocate
     - p7zip
     - shellcheck
     - the_silver_searcher
     - unrar
+    - words
 
   legacy-terminal:
     - autojump
+    - bc
     - diff-so-fancy
+    - glances
     - httpie
+    - tmuxinator
+
+  legacy-neovim:
+    - vim-spell-en
 
   legacy-devel:
     - blas
     - lapack
+    - python-pandocfilters
     - r
     - rust
     - watchman-bin
 
   legacy-development:
+    - android-tools
+    - android-udev
     - aws-cli-v2
     - cabal-install
+    - dbeaver
     - docker-buildx
     - docker-desktop
     - doppler-cli-bin
@@ -267,6 +250,7 @@ packages:
     - hugo
     - kubectl
     - kubectx
+    - postgresql
     - terraform
     - vagrant
     - virtualbox
@@ -366,6 +350,7 @@ packages:
     - rclone
     - unzip
     - wget
+    - wol
     - zip
 
     - base-devel
@@ -379,6 +364,7 @@ packages:
     - openssl
     - perl-libwww
     - python-poetry
+    - python-pygments
     - php
     - composer
     - sqlite
@@ -439,9 +425,11 @@ packages:
 
   next-terminal:
     - asciinema
+    - figlet
     - git-delta
     - fzf
     - neovim
+    - ponysay
     - tmux
 
   next-fonts:
