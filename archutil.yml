@@ -195,25 +195,11 @@ packages:
 
   graphical:
     - calibre
-    - chromium
     - google-chrome
     - gimp
-    - hexchat
     - inkscape
-    - insync
-    - keepassxc
     - mcomix
-    - neovim-qt
-    - neovide
-    - terminator
-    - transmission-gtk
     - viewnior
-    - vlc
-    - zathura
-    - zathura-djvu
-    - zathura-pdf-poppler
-    - zathura-ps
-    - foliate
 
   servers:
     - nginx
@@ -348,7 +334,11 @@ packages:
     - vicious
 
   legacy-graphical:
+    - chromium
+    - hexchat
     - mumble
+    - neovim-qt
+    - terminator
     - thunderbird
 
   next-system:
@@ -507,7 +497,17 @@ packages:
     - firefox
     - firefox-developer-edition
     - flameshot
+    - foliate
+    - insync
+    - keepassxc
     - kitty
+    - neovide
+    - transmission-gtk
+    - vlc
+    - zathura
+    - zathura-djvu
+    - zathura-pdf-poppler
+    - zathura-ps
 
   next-wifi:
     - iwd
